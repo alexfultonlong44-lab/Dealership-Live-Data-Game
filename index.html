@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Dealership Gamified Tracker</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<h1>🚗 Dealership Sales Gamified Tracker</h1>
+
+<div class="salesperson-card" data-car="car1">
+  <div class="header-row">
+    <h2>John Smith</h2>
+
+    <select class="car-select" onchange="changeCar('car1', this.value)">
+      <option value="f250">F-250</option>
+      <option value="silverado">Silverado</option>
+      <option value="corvette">Corvette</option>
+      <option value="hellcat">Hellcat</option>
+      <option value="porsche">Porsche 911</option>
+      <option value="supra">Supra</option>
+      <option value="mustang">Mustang</option>
+      <option value="raptor">Raptor</option>
+      <option value="tacoma">Tacoma</option>
+      <option value="tesla">Tesla Model S</option>
+    </select>
+
+    <div>
+      <button class="btn" onclick="moveCar('car1', 20)">Call → Contact</button>
+      <button class="btn" onclick="moveCar('car1', 40)">Set → Show</button>
+      <button class="btn" onclick="moveCar('car1', 80)">Sold Unit</button>
+    </div>
+  </div>
+
+  <div class="car-track">
+    <div class="car" id="car1"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
